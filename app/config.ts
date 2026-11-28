@@ -1,10 +1,10 @@
 export const metaData = {
-  baseUrl: "https://nextfolio-template.vercel.app/",
+  baseUrl: "https://portfolio-mshreyas-projects.vercel.app/",
   title: "Home",
-  name: "Shreya",
+  name: "Shreya M Prasanna",
   ogImage: "/opengraph-image.png",
   description:
-    "Welcome to my portfolio.",
+    "Software Engineer II at UKG in Toronto, specializing in Java, Spring Boot, Angular and full-stack development.",
 };
 
 export const socialLinks = {
