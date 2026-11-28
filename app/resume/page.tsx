@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { FaDownload } from "react-icons/fa"; 
 
 export const metadata = {
@@ -11,16 +10,23 @@ export default function Resume() {
     <section>
       {/* Skills Section */}
       <h1 className="mt-8 mb-4 text-2xl font-medium tracking-tight">Skills</h1>
-      <div className="grid grid-cols-2 md:grid-cols-3 gap-4 text-gray-700">
-        {[
-          "Angular", "Django", "FastAPI", "Git", "HTML", "Java", "JavaScript",
-          "MySQL", "Python", "REST APIs", "Springboot", "SQL"
-        ].map((skill, index) => (
-          <div key={index} className="bg-gray-200 px-4 py-2 rounded-md text-center">
-            {skill}
+      {Object.entries({
+        Languages: ["Java", "Python", "TypeScript", "JavaScript", "SQL"],
+        Frontend: ["Angular", "React"],
+        Backend: ["Spring Boot", "FastAPI", "Django", "Node.js", "REST APIs"],
+        Databases: ["MySQL", "PostgreSQL", "MongoDB", "Oracle"],
+        "Cloud & DevOps": ["AWS", "Docker", "Jenkins", "GitHub Actions", "LaunchDarkly"],
+        "Testing & Tools": ["JUnit", "Mockito", "Git", "Jira"],
+      }).map(([category, skills]) => (
+        <div key={category} className="mb-5">
+          <h2 className="mb-2 font-medium">{category}</h2>
+          <div className="flex flex-wrap gap-2">
+            {skills.map((skill) => (
+              <span key={skill} className="bg-gray-200 dark:bg-neutral-800 px-3 py-2 rounded-md">{skill}</span>
+            ))}
           </div>
-        ))}
-      </div>
+        </div>
+      ))}
 
       {/* Resume Section */}
       <h1 className="mt-12 mb-4 text-2xl font-medium tracking-tight">Resume</h1>
