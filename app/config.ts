@@ -4,7 +4,7 @@ export const metaData = {
   name: "Shreya M Prasanna",
   ogImage: "/opengraph-image.png",
   description:
-    "Software Engineer II at UKG in Toronto, specializing in Java, Spring Boot, Angular and full-stack development.",
+    "Software Engineer at UKG in Toronto, specializing in Java, Spring Boot, Angular and full-stack development.",
 };
 
 export const socialLinks = {
