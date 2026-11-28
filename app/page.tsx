@@ -18,12 +18,9 @@ export default function Page() {
       </h1>
 
       <div className="prose prose-neutral dark:prose-invert">
-        <p>
-          👋 Hi there! I'm a developer with experience building scalable web applications, combining front-end and back-end skills.  
-        </p>
-        <p>
-          I've worked at Clarivate, Accenture, and LCN, delivering impactful solutions. With a Master's in Computer Engineering from the University of Waterloo, I focus on creating responsive UIs and optimizing server-side performance.
-        </p>
+        <p>👋 Hi there! I&apos;m a Software Engineer based in Toronto, Canada, with experience building scalable web applications across frontend and backend technologies.</p>
+        <p>I&apos;ve worked at UKG, Clarivate, Accenture, and LCN, delivering impactful solutions across enterprise applications, backend performance optimization and accessible user interfaces.</p>
+        <p>With a Master of Engineering in Electrical and Computer Engineering from the University of Waterloo, I enjoy exploring new technologies and solving challenging engineering problems.</p>
       </div>
     </section>
   );
