@@ -18,9 +18,9 @@ export default function Page() {
       </h1>
 
       <div className="prose prose-neutral dark:prose-invert">
-        <p>👋 Hi there! I&apos;m a Software Engineer II at UKG, based in Toronto, Canada.</p>
-        <p>I&apos;m a full-stack developer with experience building scalable enterprise applications, optimizing backend performance and creating accessible user interfaces. I primarily work with Java, Spring Boot, Angular and TypeScript.</p>
-        <p>I hold a Master of Engineering in Electrical and Computer Engineering from the University of Waterloo and enjoy exploring new technologies and solving challenging engineering problems.</p>
+        <p>👋 Hi there! I&apos;m a Software Engineer based in Toronto, Canada, with experience building scalable web applications across frontend and backend technologies.</p>
+        <p>I&apos;ve worked at UKG, Clarivate, Accenture, and LCN, delivering impactful solutions across enterprise applications, backend performance optimization and accessible user interfaces.</p>
+        <p>With a Master of Engineering in Electrical and Computer Engineering from the University of Waterloo, I enjoy exploring new technologies and solving challenging engineering problems.</p>
       </div>
     </section>
   );
